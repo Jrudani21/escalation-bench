@@ -11,8 +11,7 @@
 
   python pipeline.py T1 [T2 ...] --sample 1
 """
-import argparse, json, subprocess, sys, time
-from pathlib import Path
+import argparse, json, subprocess, time
 import bench
 
 OUT = bench.OUT

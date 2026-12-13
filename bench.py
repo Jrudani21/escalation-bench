@@ -17,7 +17,7 @@ known-good solution (must score full) and a known-bad one (must NOT score full).
   python bench.py score T1 path.py --approach C --model opus
 """
 from __future__ import annotations
-import csv, json, subprocess, sys, tempfile, textwrap, time, argparse, os
+import csv, json, subprocess, sys, tempfile, textwrap, time, argparse
 from pathlib import Path
 
 ROOT = Path(__file__).parent
